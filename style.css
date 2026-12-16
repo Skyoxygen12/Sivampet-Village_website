@@ -5,6 +5,25 @@
     box-sizing: border-box;
 }
 
+.village-photo {
+    width: 100%;
+    max-width: 640px;
+    margin: 20px 0;
+}
+
+.village-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.village-photo figcaption {
+    margin-top: 6px;
+    color: #46544b;
+    font-size: 0.9rem;
+}
+
 body {
     body {
     font-family: "Noto Serif Telugu", "Segoe UI", Arial, sans-serif;
